@@ -7,6 +7,7 @@ import json
 import os
 import re
 import sys
+import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
@@ -167,7 +168,16 @@ def main():
     for name in sys.argv[1:]:
         path = Path(name)
         updated, steps = add_counter(path.read_text(encoding='utf-8'), weeks)
-        path.write_text(updated, encoding='utf-8')
+        # Docker-based generators may create root-owned files. Replace the file
+        # atomically through its runner-owned directory instead of writing in place.
+        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent, delete=False) as output:
+            temporary = output.name
+            output.write(updated)
+        try:
+            os.replace(temporary, path)
+        finally:
+            if os.path.exists(temporary):
+                os.unlink(temporary)
         print(f'Validated {path}: {sum(len(step["cells"]) for step in steps)} consumed squares')
 
 if __name__ == '__main__':
