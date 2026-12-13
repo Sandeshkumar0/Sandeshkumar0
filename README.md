@@ -2,9 +2,11 @@
 
 # Hey, I'm Sandesh.
 
-I'm a computer science student at KIIT, Bhubaneswar. I enjoy building backend systems and full-stack applications, and I like exploring intelligent agents and applied machine learning. I'm interested in how software can help with agriculture and rural healthcare in India.
+> Computer science student at **KIIT, Bhubaneswar**. I enjoy building backend systems and full-stack applications, and exploring intelligent agents and applied machine learning.
+>
+> I'm interested in how software can help with agriculture and rural healthcare in India.
 
-[Portfolio](https://sandesh-portfolio-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sandesh-kumar-b425922ab/) · [Email](mailto:sandeshkr07@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-355F8A?style=flat-square)](https://sandesh-portfolio-seven.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-286A9F?style=flat-square)](https://www.linkedin.com/in/sandesh-kumar-b425922ab/) [![Email](https://img.shields.io/badge/Email-496F57?style=flat-square)](mailto:sandeshkr07@gmail.com)
 
 `01` [Currently](#currently) &nbsp; / &nbsp; `02` [Selected work](#selected-work) &nbsp; / &nbsp; `03` [Tools](#tools-i-work-with) &nbsp; / &nbsp; `04` [Contribution snake](#contribution-snake)
 
