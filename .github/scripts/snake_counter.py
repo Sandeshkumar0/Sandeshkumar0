@@ -129,7 +129,7 @@ def timeline(svg, weeks):
     return float(duration.group(1)), steps
 
 
-def add_counter(svg, weeks):
+def add_counter(svg, weeks, dark=False):
     duration, steps = timeline(svg, weeks)
     root = ET.fromstring(svg)
     x, y, width, height = map(float, root.attrib['viewBox'].split())
@@ -139,7 +139,8 @@ def add_counter(svg, weeks):
     root.set('height', f'{height+44:g}')
     ET.register_namespace('', SVG_NS)
     # Distinct opacity keyframes avoid interpolation and restart at zero each cycle.
-    definitions = ['.counter-label{font:10px ui-monospace,monospace;fill:#57606a}.counter-value{font:600 16px ui-monospace,monospace;fill:#24292f}@media(prefers-color-scheme:dark){.counter-label{fill:#8b949e}.counter-value{fill:#e6edf3}}']
+    label_color, value_color = ('#8b949e', '#e6edf3') if dark else ('#57606a', '#24292f')
+    definitions = [f'.counter-label{{font:12px ui-monospace,monospace;fill:{label_color}}}.counter-value{{font:600 20px ui-monospace,monospace;fill:{value_color}}}']
     snapshots = [(0.0, 0)] + [(step['percent'], step['cumulative']) for step in steps]
     right = x + width - 12
     ET.SubElement(root, f'{{{SVG_NS}}}text', {'class':'counter-label','x':f'{right:g}','y':f'{y-26:g}','text-anchor':'end'}).text = 'Contributions collected'
@@ -167,7 +168,7 @@ def main():
     weeks = fetch_calendar()
     for name in sys.argv[1:]:
         path = Path(name)
-        updated, steps = add_counter(path.read_text(encoding='utf-8'), weeks)
+        updated, steps = add_counter(path.read_text(encoding='utf-8'), weeks, dark=path.stem.endswith('-dark'))
         # Docker-based generators may create root-owned files. Replace the file
         # atomically through its runner-owned directory instead of writing in place.
         with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent, delete=False) as output:

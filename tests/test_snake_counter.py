@@ -43,6 +43,13 @@ class CounterTests(unittest.TestCase):
         _, steps = counter.add_counter(same_time, WEEKS)
         self.assertEqual([step['cumulative'] for step in steps], [50, 65, 90])
 
+    def test_explicit_light_and_dark_colors(self):
+        light, _ = counter.add_counter(SVG, WEEKS)
+        dark, _ = counter.add_counter(SVG, WEEKS, dark=True)
+        self.assertIn('fill:#24292f', light)
+        self.assertIn('fill:#e6edf3', dark)
+        self.assertNotIn('prefers-color-scheme', light)
+
     def test_empty_squares_do_not_increment(self):
         single=SVG.replace('<rect class="c c3" x="2" y="50"/>','<rect class="c" x="2" y="50"/>')
         _, steps=counter.add_counter(single,WEEKS)
