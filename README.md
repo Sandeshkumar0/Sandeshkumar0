@@ -54,12 +54,12 @@ A car-rental prototype with a React frontend and Django API for fleet browsing, 
 
 ## Tools I work with
 
-- **Languages:** `Python`, `JavaScript`, `TypeScript`, `Java`, `C++`, `SQL`
-- **Backend:** `Node.js`, `Express`, `Django`, `Django REST Framework`
-- **Frontend:** `React`, `Next.js`, `Vite`, `Tailwind CSS`
-- **Databases:** `PostgreSQL`, `MongoDB`, `SQLite`
-- **Machine learning:** `TensorFlow`, `OpenCV`, `scikit-learn`, `XGBoost`, `Gymnasium`, `Stable-Baselines3`
-- **Development and deployment:** `Git`, `GitHub Actions`, `pytest`, `Vercel`
+- **Languages:** ![Python](https://img.shields.io/badge/Python-306998?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-8B741D?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-286A9F?style=flat-square) ![Java](https://img.shields.io/badge/Java-A95335?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-465F9F?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-526D82?style=flat-square)
+- **Backend:** ![Node.js](https://img.shields.io/badge/Node.js-397A42?style=flat-square) ![Express](https://img.shields.io/badge/Express-555D68?style=flat-square) ![Django](https://img.shields.io/badge/Django-256148?style=flat-square) ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-98604A?style=flat-square)
+- **Frontend:** ![React](https://img.shields.io/badge/React-14627A?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-454B55?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-6854A4?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-187D8F?style=flat-square)
+- **Databases:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-355F8A?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-397A42?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-306F91?style=flat-square)
+- **Machine learning:** ![TensorFlow](https://img.shields.io/badge/TensorFlow-A85A20?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-7A4D8F?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-9A6231?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-876032?style=flat-square) ![Gymnasium](https://img.shields.io/badge/Gymnasium-496F57?style=flat-square) ![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-6A557D?style=flat-square)
+- **Development and deployment:** ![Git](https://img.shields.io/badge/Git-A64E37?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-3C6DA1?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-467289?style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-454B55?style=flat-square)
 
 ## Things I'm curious about
 
