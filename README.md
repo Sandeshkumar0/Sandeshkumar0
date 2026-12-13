@@ -1,8 +1,14 @@
+![Sandesh Kumar — backend, full-stack and intelligent agents](assets/profile-banner.svg)
+
 # Hey, I'm Sandesh.
 
 I'm a computer science student at KIIT, Bhubaneswar. I enjoy building backend systems and full-stack applications, and I like exploring intelligent agents and applied machine learning. I'm interested in how software can help with agriculture and rural healthcare in India.
 
 [Portfolio](https://sandesh-portfolio-seven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/sandesh-kumar-b425922ab/) · [Email](mailto:sandeshkr07@gmail.com)
+
+`01` [Currently](#currently) &nbsp; / &nbsp; `02` [Selected work](#selected-work) &nbsp; / &nbsp; `03` [Tools](#tools-i-work-with) &nbsp; / &nbsp; `04` [Contribution snake](#contribution-snake)
+
+---
 
 ## Currently
 
