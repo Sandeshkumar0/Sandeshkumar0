@@ -23,7 +23,7 @@ class CounterTests(unittest.TestCase):
         self.assertIn('0%{opacity:1}10%{opacity:0}',result)
         self.assertIn('40%{opacity:1}100%{opacity:1}',result)
         self.assertIn('10000ms steps(1,end) infinite',result)
-        self.assertEqual(root.get('viewBox'),'-16 -76 96 236')
+        self.assertEqual(root.get('viewBox'),'-16 -100 96 260')
 
     def test_mismatch_and_duplicate_square_fail_closed(self):
         duplicate=SVG.replace('</svg>','<rect class="c c0" x="2" y="2"/></svg>')

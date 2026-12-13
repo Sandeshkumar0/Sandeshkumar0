@@ -135,15 +135,15 @@ def add_counter(svg, weeks, dark=False):
     x, y, width, height = map(float, root.attrib['viewBox'].split())
     if 'Contributions collected' in svg:
         raise ValueError('Counter already exists')
-    root.set('viewBox', f'{x:g} {y-44:g} {width:g} {height+44:g}')
-    root.set('height', f'{height+44:g}')
+    root.set('viewBox', f'{x:g} {y-68:g} {width:g} {height+68:g}')
+    root.set('height', f'{height+68:g}')
     ET.register_namespace('', SVG_NS)
     # Distinct opacity keyframes avoid interpolation and restart at zero each cycle.
     label_color, value_color = ('#8b949e', '#e6edf3') if dark else ('#57606a', '#24292f')
-    definitions = [f'.counter-label{{font:12px ui-monospace,monospace;fill:{label_color}}}.counter-value{{font:600 20px ui-monospace,monospace;fill:{value_color}}}']
+    definitions = [f'.counter-label{{font:12px ui-monospace,monospace;fill:{label_color}}}.counter-value{{font:600 20px ui-monospace,monospace;fill:{value_color}}}@media(max-width:500px){{.counter-label{{font-size:22px}}.counter-value{{font-size:30px}}}}']
     snapshots = [(0.0, 0)] + [(step['percent'], step['cumulative']) for step in steps]
     right = x + width - 12
-    ET.SubElement(root, f'{{{SVG_NS}}}text', {'class':'counter-label','x':f'{right:g}','y':f'{y-26:g}','text-anchor':'end'}).text = 'Contributions collected'
+    ET.SubElement(root, f'{{{SVG_NS}}}text', {'class':'counter-label','x':f'{right:g}','y':f'{y-45:g}','text-anchor':'end'}).text = 'Contributions collected'
     for i, (start, value) in enumerate(snapshots):
         end = snapshots[i+1][0] if i+1 < len(snapshots) else 100.0
         frames = f'0%{{opacity:{1 if i == 0 else 0}}}'
@@ -154,7 +154,7 @@ def add_counter(svg, weeks, dark=False):
         else:
             frames += '100%{opacity:1}'
         definitions.append(f'@keyframes contribution-counter-{i}{{{frames}}}.contribution-counter-{i}{{opacity:{1 if i == 0 else 0};animation:contribution-counter-{i} {duration:g}ms steps(1,end) infinite}}')
-        ET.SubElement(root, f'{{{SVG_NS}}}text', {'class':f'counter-value contribution-counter-{i}','x':f'{right:g}','y':f'{y-7:g}','text-anchor':'end','aria-hidden':'true'}).text = str(value)
+        ET.SubElement(root, f'{{{SVG_NS}}}text', {'class':f'counter-value contribution-counter-{i}','x':f'{right:g}','y':f'{y-13:g}','text-anchor':'end','aria-hidden':'true'}).text = str(value)
     extra = ET.SubElement(root, f'{{{SVG_NS}}}style')
     extra.text = ''.join(definitions)
     result = ET.tostring(root, encoding='unicode')
