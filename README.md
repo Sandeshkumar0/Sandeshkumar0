@@ -12,6 +12,8 @@
 
 ---
 
+[View the featured projects](#selected-work) · [Open the Vercel portfolio](https://sandesh-portfolio-seven.vercel.app/)
+
 ## Currently
 
 I'm developing MESY, an agriculture and farm-management prototype, and experimenting with cooperative agents and reinforcement learning. I'm also exploring distributed systems, backend architecture, and multi-agent research workflows while preparing for software engineering opportunities.
