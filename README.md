@@ -16,9 +16,15 @@
 
 ## Currently
 
-I'm developing MESY, an agriculture and farm-management prototype, and experimenting with cooperative agents and reinforcement learning. I'm also exploring distributed systems, backend architecture, and multi-agent research workflows while preparing for software engineering opportunities.
+I'm building student-focused and full-stack applications, with particular interests in backend architecture, data integrity and AI-assisted systems. I also work on MESY, an agriculture and farm-management prototype, and experiment with cooperative agents and reinforcement learning.
 
 ## Selected work
+
+A few projects that demonstrate different parts of my engineering interests. Each repository explains its current implementation and limitations.
+
+### [3D Resume](https://github.com/Sandeshkumar0/3d-resume)
+
+An interactive portfolio alongside a conventional résumé view. [Open the portfolio experience](https://3d-resume-zeta.vercel.app/).
 
 ### [MESY — Smart Agriculture](https://github.com/Sandeshkumar0/smart_agri)
 
@@ -28,7 +34,7 @@ A farm dashboard for field records, weather, crop analytics, pest scans and advi
 
 ### [Zombie Survival — Reinforcement Learning](https://github.com/Sandeshkumar0/reinforcement_learning)
 
-A survival simulation where humans learn to escape and bomber agents learn to protect them. Staged PPO training, event-based rewards and seeded evaluations make experiments easier to reproduce and compare.
+A survival simulation where humans learn to escape and bomber agents learn to protect them. Staged PPO training, event-based rewards and seeded evaluations make experiments easier to reproduce and compare. [Engineering case study](case-studies/zombie-survival.md).
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square) ![Gymnasium](https://img.shields.io/badge/Gymnasium-496F57?style=flat-square) ![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-6A557D?style=flat-square) ![PPO](https://img.shields.io/badge/PPO-805B39?style=flat-square)
 
