@@ -1,22 +1,32 @@
-![Sandesh Kumar — backend, full-stack and intelligent agents](assets/profile-banner.svg)
+# [Hi 👋 I am Sandesh Kumar](https://github.com/Sandeshkumar0)
 
-# Hey, I'm Sandesh.
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-19ACE0?style=for-the-badge)](https://3d-resume-zeta.vercel.app/) [![Email](https://img.shields.io/badge/EMAIL-EA5966?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeshkr07@gmail.com) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-087CB5?style=for-the-badge)](https://www.linkedin.com/in/sandesh-kumar-b425922ab/)
 
-> Computer science student at **KIIT, Bhubaneswar**. I enjoy building backend systems and full-stack applications, and exploring intelligent agents and applied machine learning.
->
-> I'm interested in how software can help with agriculture and rural healthcare in India.
+![Sandesh Kumar — Backend Developer, AI/ML Systems. Exploring and building. Riverside portrait with blue brush strokes.](assets/profile-banner.svg)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-355F8A?style=flat-square)](https://sandesh-portfolio-seven.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-286A9F?style=flat-square)](https://www.linkedin.com/in/sandesh-kumar-b425922ab/) [![Email](https://img.shields.io/badge/Email-496F57?style=flat-square)](mailto:sandeshkr07@gmail.com)
+### My Tech Toolbox 🧰
 
-`01` [Currently](#currently) &nbsp; / &nbsp; `02` [Selected work](#selected-work) &nbsp; / &nbsp; `03` [Tools](#tools-i-work-with) &nbsp; / &nbsp; `04` [Contribution snake](#contribution-snake)
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="React" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="40" height="40" />
+</p>
+
+- My primary coding language: **Python**.
+- Computer science student at **KIIT, Bhubaneswar**.
+- I build **backend APIs, full-stack applications and applied AI/ML systems**.
+- Currently exploring **cooperative agents and reinforcement learning**, and building technology for agriculture and rural healthcare.
+- Explore my [portfolio](https://3d-resume-zeta.vercel.app/) or connect with me on [LinkedIn](https://www.linkedin.com/in/sandesh-kumar-b425922ab/) · [Email](mailto:sandeshkr07@gmail.com).
 
 ---
 
-[View the featured projects](#selected-work) · [Open the Vercel portfolio](https://sandesh-portfolio-seven.vercel.app/)
-
-## Currently
-
-I'm building student-focused and full-stack applications, with particular interests in backend architecture, data integrity and AI-assisted systems. I also work on MESY, an agriculture and farm-management prototype, and experiment with cooperative agents and reinforcement learning.
+<details>
+<summary><b>Selected projects</b></summary>
 
 ## Selected work
 
@@ -62,6 +72,12 @@ A car-rental prototype with a React frontend and Django API for fleet browsing, 
 
 ![Python](https://img.shields.io/badge/Python-306998?style=flat-square) ![Django](https://img.shields.io/badge/Django-256148?style=flat-square) ![React](https://img.shields.io/badge/React-14627A?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-355F8A?style=flat-square)
 
+
+</details>
+
+<details>
+<summary><b>More about my tools and interests</b></summary>
+
 ## Tools I work with
 
 - **Languages:** ![Python](https://img.shields.io/badge/Python-306998?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-8B741D?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-286A9F?style=flat-square) ![Java](https://img.shields.io/badge/Java-A95335?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-465F9F?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-526D82?style=flat-square)
@@ -75,9 +91,17 @@ A car-rental prototype with a React frontend and Django API for fleet browsing, 
 
 How distributed systems handle failures, how agents learn to cooperate, and how machine learning can be useful beyond notebooks. I also want to build software that solves practical problems in rural India.
 
+
+</details>
+
+<details>
+<summary><b>My contribution snake</b></summary>
+
 ## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sandeshkumar0/Sandeshkumar0/gh-pages/github-contribution-grid-snake-dark.svg">
   <img alt="Animated GitHub contribution snake with a running contribution count" src="https://raw.githubusercontent.com/Sandeshkumar0/Sandeshkumar0/gh-pages/github-contribution-grid-snake.svg" width="100%">
 </picture>
+
+</details>
